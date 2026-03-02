@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <link rel="stylesheet" href="style.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8">
+  <title>Update My Research</title>
+</head>
+
+<body class="body">
+  <nav>
+    <img src="images/BrandingImage.jpg" id="branding-logo" height="70" width="80" alt="Brand Logo">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="think.html">Think</a></li>
+      <li><a href="library.html">Library</a></li>
+      <li><a href="support.html">Support</a></li>
+      <li><a href="login.html">Login</a></li>
+    </ul>
+  </nav>
+  <h1 class="header">Sign Up!</h1>
+  <div class="background-image">
+      <div class="form-container">
+<form action="/signup" method="post">
+  <p>
+    <label for="first">First:</label>
+    <input
+      type="text"
+      id="first"
+      name="first"
+      required
+      pattern="[A-Za-zÀ-ÿ' -]{2,30}"
+      title="First name: 2-30 letters, spaces, apostrophes, or hyphens."
+    >
+  </p>
+
+  <p>
+    <label for="last">Last:</label>
+    <input
+      type="text"
+      id="last"
+      name="last"
+      required
+      pattern="[A-Za-zÀ-ÿ' -]{2,30}"
+      title="Last name: 2-30 letters, spaces, apostrophes, or hyphens."
+    >
+  </p>
+
+  <p>
+    <label for="mail">Email:</label>
+    <input
+      type="email"
+      id="mail"
+      name="email"
+      required
+      pattern="/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/"
+      title="Enter a valid email address (example: name@example.com)."
+    >
+  </p>
+
+  <input type="submit" value="Sign Up" aria-label="Sign Up">
+</form>
+      </div>
+  </div>
+  <footer>
+    <p>&copy; 2025 Update My Research. All rights reserved.</p>
+  </footer>
+</body>
+</html>

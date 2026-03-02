@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <link rel="stylesheet" href="style.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8">
+  <title>Update My Research</title>
+</head>
+
+<body class="body">
+  <nav>
+    <img src="images/BrandingImage.jpg" id="branding-logo" height="70" width="80" alt="Brand Logo">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="think.html">Think</a></li>
+      <li><a href="library.html">Library</a></li>
+      <li><a href="support.html">Support</a></li>
+      <li><a href="login.html">Login</a></li>
+    </ul>
+  </nav>
+  <h1 class="header">Need help? We're here to support you. Real-time assistance, and expert consulting, we've got you covered.</h1>
+  <div>
+  <section class="help-desk" aria-label="Help desk ticket form">
+    <h2>Submit a Support Ticket</h2>
+    <p>Fill out the form below to get assistance from our support team. (24/7 availability)</p>
+    <form class="help-desk__form" id="help-desk-form">
+      <label for="ticket-name">Your Name</label>
+      <input type="text" id="ticket-name" name="ticket-name" placeholder="Enter your full name" pattern="[A-Za-z][A-Za-z\s'\-]{1,49}" title="2-50 characters. Letters, spaces, apostrophes, and hyphens only." required>
+
+      <label for="ticket-email">Email Address</label>
+      <input type="email" id="ticket-email" name="ticket-email" placeholder="your.email@example.com" pattern="[^\s@]+@[^\s@]+\.[^\s@]{2,}" title="Enter a valid email address (example: name@example.com)." required>
+
+      <label for="ticket-category">Issue Category</label>
+      <select id="ticket-category" name="ticket-category" required>
+        <option value="">-- Select a category --</option>
+        <option value="technical">Technical Issue</option>
+        <option value="account">Account & Billing</option>
+        <option value="feature">Feature Request</option>
+        <option value="other">Other</option>
+      </select>
+
+      <label for="ticket-description">Description</label>
+      <textarea id="ticket-description" name="ticket-description" rows="6" placeholder="Please describe your issue in detail..." minlength="10" maxlength="1000" title="10-1000 characters. Letters, numbers, spaces, and basic punctuation only." required></textarea>
+
+      <button type="submit" id="ticket-submit">Submit Ticket</button>
+    </form>
+    <div id="ticket-confirmation" class="help-desk__confirmation" style="display:none;">
+    </div>
+  </section>
+  </div>
+  <footer>
+    <p>
+      <a href="login.html">Sign Up Here!</a>
+    </p>
+    <p>&copy; 2025 Update My Research. All rights reserved.</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
