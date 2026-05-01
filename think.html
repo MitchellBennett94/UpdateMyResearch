@@ -2,45 +2,61 @@
 <html lang="en">
 
 <head>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@1.0.2/css/bulma.min.css">
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/hover.css/2.3.1/css/hover-min.css">
+  <link rel="stylesheet" href="https://unpkg.com/balloon-css/balloon.min.css">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta charset="UTF-8">
   <title>Update My Research</title>
 </head>
 
 <body class="body">
-  <nav>
-    <img src="images/BrandingImage.jpg" id="branding-logo" height="70" width="80" alt="Brand Logo">
-    <ul>
-      <li><a href="index.html">Home</a></li>
-      <li><a href="think.html">Think</a></li>
-      <li><a href="library.html">Library</a></li>
-      <li><a href="support.html">Support</a></li>
-      <li><a href="login.html">Login</a></li>
-    </ul>
+  <nav class="navbar site-navbar is-fixed-top" role="navigation" aria-label="main navigation">
+    <div class="navbar-brand">
+      <a class="navbar-item" href="index.html" aria-label="Open Home Page">
+        <img src="images/BrandingImage.jpg" id="branding-logo" height="70" width="80" alt="Brand Logo">
+      </a>
+      <a role="button" class="navbar-burger" aria-label="menu" aria-expanded="false" data-target="mainNavbarMenu">
+        <span aria-hidden="true"></span>
+        <span aria-hidden="true"></span>
+        <span aria-hidden="true"></span>
+      </a>
+    </div>
+
+    <div id="mainNavbarMenu" class="navbar-menu">
+      <div class="navbar-end">
+        <a href="index.html" class="navbar-item hvr-underline-from-center" data-balloon="Open Home Page" data-balloon-pos="down">Home</a>
+        <a href="think.html" class="navbar-item hvr-underline-from-center" data-balloon="Open Discussion Board" data-balloon-pos="down">Think</a>
+        <a href="library.html" class="navbar-item hvr-underline-from-center" data-balloon="Open Library Page" data-balloon-pos="down">Library</a>
+        <a href="support.html" class="navbar-item hvr-underline-from-center" data-balloon="Open Support Page" data-balloon-pos="down">Support</a>
+        <a href="login.html" class="navbar-item hvr-underline-from-center" data-balloon="Open Login Page" data-balloon-pos="down">Login</a>
+      </div>
+    </div>
   </nav>
-  <h1 class="header">Think together with online discussion boards.</h1>
-  <div class="discussion-board">
-    <h2>Enhance networking by meeting new collaborators and giving feedback.</h2>
+  <h1 class="header title is-3 animate__animated animate__fadeInDown">Think together with online discussion boards.</h1>
+  <div class="discussion-board box section">
+    <h2 class="subtitle is-4">Enhance networking by meeting new collaborators and giving feedback.</h2>
     <p>Utilize threaded discussions to keep conversations organized and easy to follow.</p>
     <p>Participate in topic-specific groups to connect with experts in your field of study.</p>
     <p>Receive notifications for new posts and replies to stay updated on discussions that matter to you.</p>
     <h2><span class="header">Discussion Board:</span></h2>
     <form class="discussion-form" id="discussion-form">
       <label for="discussion-title">Title</label>
-      <input type="text" id="discussion-title" name="discussion-title" placeholder="Enter post title" pattern="[A-Za-z0-9][A-Za-z0-9\s.,!?'\-]{2,99}" title="3-100 characters. Letters, numbers, spaces, and basic punctuation only.">
+      <input class="input" type="text" id="discussion-title" name="discussion-title" placeholder="Enter post title" pattern="[A-Za-z0-9][A-Za-z0-9\s.,!?'\-]{2,99}" title="3-100 characters. Letters, numbers, spaces, and basic punctuation only.">
       <label for="discussion-body">Message</label>
-      <textarea id="discussion-body" name="discussion-body" rows="4" placeholder="Share your thoughts..." minlength="5" maxlength="1000" title="5-1000 characters. Letters, numbers, spaces, and basic punctuation only."></textarea>
+      <textarea class="textarea" id="discussion-body" name="discussion-body" rows="4" placeholder="Share your thoughts..." minlength="5" maxlength="1000" title="5-1000 characters. Letters, numbers, spaces, and basic punctuation only."></textarea>
 
-      <button type="button" id="discussion-submit">Post</button>
+      <button type="button" id="discussion-submit" class="button is-info hvr-grow" data-balloon="Publish Discussion Post" data-balloon-pos="up">Post</button>
     </form>
 
-    <div class="discussion-list" id="discussion-list">
+    <div class="discussion-list content" id="discussion-list">
     </div>
   </div>
-  <footer>
+  <footer class="footer py-4">
     <p>
-      <a href="login.html">Sign Up Here!</a>
+      <a href="login.html" class="button is-link is-light" data-balloon="Open Sign Up Page" data-balloon-pos="up">Sign Up Here!</a>
     </p>
     <p>&copy; 2025 Update My Research. All rights reserved.</p>
   </footer>

@@ -44,7 +44,7 @@ body {
 /* ========================
    NAVIGATION
    ======================== */
-nav {
+.site-navbar {
     position: fixed;
     top: 0;
     left: 0;
@@ -57,6 +57,50 @@ nav {
     justify-content: center;
     align-items: center;
     gap: 30px;
+}
+
+.site-navbar .navbar-brand,
+.site-navbar .navbar-menu,
+.site-navbar .navbar-end,
+.site-navbar .navbar-item {
+    background-color: transparent;
+    border: 0;
+    border-radius: 0;
+    padding: 0;
+    margin-bottom: 0;
+    box-shadow: none;
+    overflow: visible;
+    min-height: 0;
+}
+
+.site-navbar .navbar-item {
+    padding: 12px 16px;
+    color: var(--primary-text-color);
+}
+
+.site-navbar .navbar-item:hover,
+.site-navbar .navbar-item:focus {
+    background-color: #028c9e;
+    color: var(--link-hover-color);
+    border-bottom-color: transparent;
+}
+
+.site-navbar .navbar-burger {
+    color: var(--primary-text-color);
+}
+
+.site-navbar .navbar-menu {
+    box-shadow: none;
+}
+
+@media screen and (max-width: 1023px) {
+    .site-navbar .navbar-menu {
+        background-color: var(--secondary-bg-color);
+    }
+
+    .site-navbar .navbar-item {
+        padding: 12px 20px;
+    }
 }
 
 nav ul {

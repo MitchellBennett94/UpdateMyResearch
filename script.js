@@ -18,6 +18,37 @@ function nextImage() {
     }
 }
 
+/////Bulma navbar burger/////
+//Enables the mobile burger menu on pages that include the Bulma navbar.
+(function () {
+    const burgers = document.querySelectorAll('.navbar-burger');
+    burgers.forEach((burger) => {
+        burger.addEventListener('click', () => {
+            const targetId = burger.dataset.target;
+            const target = document.getElementById(targetId);
+            if (!target) return;
+            burger.classList.toggle('is-active');
+            target.classList.toggle('is-active');
+            burger.setAttribute('aria-expanded', burger.classList.contains('is-active') ? 'true' : 'false');
+        });
+    });
+
+    const menuLinks = document.querySelectorAll('.site-navbar .navbar-menu .navbar-item');
+    menuLinks.forEach((link) => {
+        link.addEventListener('click', () => {
+            const menu = link.closest('.navbar-menu');
+            const navbar = link.closest('.site-navbar');
+            if (!menu || !navbar) return;
+            const burger = navbar.querySelector('.navbar-burger');
+            menu.classList.remove('is-active');
+            if (burger) {
+                burger.classList.remove('is-active');
+                burger.setAttribute('aria-expanded', 'false');
+            }
+        });
+    });
+})();
+
 /////Regular Expressions/////
 //Improve data quality, and reduce invalid form submissions.
 const nameRegex = /^[A-Za-z][A-Za-z\s'\-]{1,49}$/;

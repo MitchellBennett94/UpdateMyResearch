@@ -2,41 +2,61 @@
 <html lang="en">
 
 <head>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@1.0.2/css/bulma.min.css">
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/hover.css/2.3.1/css/hover-min.css">
+  <link rel="stylesheet" href="https://unpkg.com/balloon-css/balloon.min.css">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta charset="UTF-8">
   <title>Update My Research</title>
 </head>
 
 <body class="body">
-  <nav>
-    <img src="images/BrandingImage.jpg" id="branding-logo" height="70" width="80" alt="Brand Logo">
-    <ul>
-      <li><a href="index.html">Home</a></li>
-      <li><a href="think.html">Think</a></li>
-      <li><a href="library.html">Library</a></li>
-      <li><a href="support.html">Support</a></li>
-      <li><a href="login.html">Login</a></li>
-    </ul>
+  <nav class="navbar site-navbar is-fixed-top" role="navigation" aria-label="main navigation">
+    <div class="navbar-brand">
+      <a class="navbar-item" href="index.html" aria-label="Open Home Page">
+        <img src="images/BrandingImage.jpg" id="branding-logo" height="70" width="80" alt="Brand Logo">
+      </a>
+      <a role="button" class="navbar-burger" aria-label="menu" aria-expanded="false" data-target="mainNavbarMenu">
+        <span aria-hidden="true"></span>
+        <span aria-hidden="true"></span>
+        <span aria-hidden="true"></span>
+      </a>
+    </div>
+
+    <div id="mainNavbarMenu" class="navbar-menu">
+      <div class="navbar-end">
+        <a href="index.html" class="navbar-item hvr-underline-from-center" data-balloon="Open Home Page" data-balloon-pos="down">Home</a>
+        <a href="think.html" class="navbar-item hvr-underline-from-center" data-balloon="Open Discussion Board" data-balloon-pos="down">Think</a>
+        <a href="library.html" class="navbar-item hvr-underline-from-center" data-balloon="Open Library Page" data-balloon-pos="down">Library</a>
+        <a href="support.html" class="navbar-item hvr-underline-from-center" data-balloon="Open Support Page" data-balloon-pos="down">Support</a>
+        <a href="login.html" class="navbar-item hvr-underline-from-center" data-balloon="Open Login Page" data-balloon-pos="down">Login</a>
+      </div>
+    </div>
   </nav>
-  <h1 class="header">Explore our extensive database to find relevant literature and resources for your research.</h1>
-  <section class="library-search" aria-label="Library search">
+  <h1 class="header title is-3 animate__animated animate__fadeInDown">Explore our extensive database to find relevant literature and resources for your research.</h1>
+  <section class="library-search box section" aria-label="Library search">
     <div class="library-search__controls">
-      <h2>Peer-reviewed Articles/Journals</h2>
+      <h2 class="subtitle is-4">Peer-reviewed Articles/Journals</h2>
       <label for="library-query"></label>
-      <div class="library-search__input-row">
-        <input type="search" id="library-query" name="library-query" placeholder="e.g. renewable energy policy">
-        <button type="button" id="library-search-btn">Search</button>
+      <div class="library-search__input-row field has-addons">
+        <p class="control is-expanded">
+          <input class="input" type="search" id="library-query" name="library-query" placeholder="e.g. renewable energy policy">
+        </p>
+        <p class="control">
+          <button type="button" id="library-search-btn" class="button is-info hvr-grow" data-balloon="Search Library" data-balloon-pos="up">Search</button>
+        </p>
       </div>
       <p class="library-search__hint">Search matches titles and descriptions. Leave blank to show all.</p>
     </div>
-    <div id="library-results" class="library-search__results" aria-live="polite">
+    <div id="library-results" class="library-search__results content" aria-live="polite">
     </div>
   </section>
 
-  <footer>
+  <footer class="footer py-4">
     <p>
-      <a href="login.html">Sign Up Here!</a>
+      <a href="login.html" class="button is-link is-light" data-balloon="Open Sign Up Page" data-balloon-pos="up">Sign Up Here!</a>
     </p>
     <p>&copy; 2025 Update My Research. All rights reserved.</p>
   </footer>

@@ -2,30 +2,47 @@
 <html lang="en">
 
 <head>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@1.0.2/css/bulma.min.css">
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/hover.css/2.3.1/css/hover-min.css">
+  <link rel="stylesheet" href="https://unpkg.com/balloon-css/balloon.min.css">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta charset="UTF-8">
   <title>Update My Research</title>
 </head>
 
 <body class="body">
-  <nav>
-    <img src="images/BrandingImage.jpg" id="branding-logo" height="70" width="80" alt="Brand Logo">
-    <ul>
-      <li><a href="index.html">Home</a></li>
-      <li><a href="think.html">Think</a></li>
-      <li><a href="library.html">Library</a></li>
-      <li><a href="support.html">Support</a></li>
-      <li><a href="login.html">Login</a></li>
-    </ul>
+  <nav class="navbar site-navbar is-fixed-top" role="navigation" aria-label="main navigation">
+    <div class="navbar-brand">
+      <a class="navbar-item" href="index.html" aria-label="Open Home Page">
+        <img src="images/BrandingImage.jpg" id="branding-logo" height="70" width="80" alt="Brand Logo">
+      </a>
+      <a role="button" class="navbar-burger" aria-label="menu" aria-expanded="false" data-target="mainNavbarMenu">
+        <span aria-hidden="true"></span>
+        <span aria-hidden="true"></span>
+        <span aria-hidden="true"></span>
+      </a>
+    </div>
+
+    <div id="mainNavbarMenu" class="navbar-menu">
+      <div class="navbar-end">
+        <a href="index.html" class="navbar-item hvr-underline-from-center" data-balloon="Open Home Page" data-balloon-pos="down">Home</a>
+        <a href="think.html" class="navbar-item hvr-underline-from-center" data-balloon="Open Discussion Board" data-balloon-pos="down">Think</a>
+        <a href="library.html" class="navbar-item hvr-underline-from-center" data-balloon="Open Library Page" data-balloon-pos="down">Library</a>
+        <a href="support.html" class="navbar-item hvr-underline-from-center" data-balloon="Open Support Page" data-balloon-pos="down">Support</a>
+        <a href="login.html" class="navbar-item hvr-underline-from-center" data-balloon="Open Login Page" data-balloon-pos="down">Login</a>
+      </div>
+    </div>
   </nav>
-  <h1 class="header">Sign Up!</h1>
+  <h1 class="header title is-3 animate__animated animate__fadeInDown">Sign Up!</h1>
   <div class="background-image">
-      <div class="form-container">
-<form action="/signup" method="post">
+      <div class="form-container animate__animated animate__fadeInUp">
+<form action="/signup" method="post" class="box">
   <p>
     <label for="first">First:</label>
     <input
+      class="input"
       type="text"
       id="first"
       name="first"
@@ -38,6 +55,7 @@
   <p>
     <label for="last">Last:</label>
     <input
+      class="input"
       type="text"
       id="last"
       name="last"
@@ -50,6 +68,7 @@
   <p>
     <label for="mail">Email:</label>
     <input
+      class="input"
       type="email"
       id="mail"
       name="email"
@@ -59,12 +78,13 @@
     >
   </p>
 
-  <input type="submit" value="Sign Up" aria-label="Sign Up">
+  <input type="submit" value="Sign Up" aria-label="Sign Up" class="button is-primary is-fullwidth hvr-grow" data-balloon="Submit Sign Up Form" data-balloon-pos="up">
 </form>
       </div>
   </div>
-  <footer>
+  <footer class="footer py-4">
     <p>&copy; 2025 Update My Research. All rights reserved.</p>
   </footer>
+  <script src="script.js"></script>
 </body>
 </html>
